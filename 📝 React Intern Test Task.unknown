@@ -1,0 +1,16 @@
+📝 React Intern Test Task
+🎯 Task: Create a User Registration Form using React
+🔧 Requirements
+1. Form Fields
+Full Name (Required)
+
+Email (Required, must be valid format)
+
+Password (Required, minimum 6 characters)
+
+Confirm Password (Must match Password)
+
+Age (Optional, number between 18–100)
+
+2. Validations
+Show error messages under fields when validation fails.

@@ -1,0 +1,16 @@
+📝 Node.js Intern Test Task
+🎯 Task: Build a RESTful API for User Management
+🔧 Requirements
+✅ Basic CRUD Functionality
+Create User
+
+Read Users
+
+Get all users
+
+Get single user by ID
+
+Update User
+
+Delete User
+
